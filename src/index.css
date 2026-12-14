@@ -1,0 +1,10 @@
+@import "tailwindcss";
+@theme{--color-navy:#0B2B40;--color-pine:#2F5D50;--color-foam:#8FC1B5;--color-fog:#E6ECEF;--color-amber:#E9A23B;--font-display:"Fraunces",Georgia,serif;--font-sans:"DM Sans",system-ui,sans-serif}
+body{background:#E6ECEF;color:#0B2B40;font-family:var(--font-sans);overflow-x:hidden}
+.sheet{background:#fff;border-radius:6px;box-shadow:0 12px 26px -14px rgba(11,43,64,.5)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;border-radius:999px;padding:0 1.6rem;font-weight:700;transition:transform .2s,filter .2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.05)}.btn:disabled{opacity:.4;transform:none}
+.inp{width:100%;border:1px solid rgba(11,43,64,.25);border-radius:.6rem;padding:.7rem .8rem;background:#fff}
+.hatch{background:repeating-linear-gradient(45deg,rgba(11,43,64,.55) 0 1.5px,transparent 1.5px 6px);-webkit-mask-image:radial-gradient(circle 70px at var(--x,-200px) var(--y,-200px),#000,transparent);mask-image:radial-gradient(circle 70px at var(--x,-200px) var(--y,-200px),#000,transparent)}
+.inp:focus-visible,.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #E9A23B;outline-offset:2px}
+@keyframes scan{from{top:0}to{top:calc(100% - 3px)}}.scan{animation:scan 1.6s ease-in-out infinite alternate}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
